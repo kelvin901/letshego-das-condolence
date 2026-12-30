@@ -155,7 +155,7 @@ function App() {
           <div className="contribute-heading"><div><p className="overline">A few words can mean so much</p><h2>Leave Isaiah<br/>a Message</h2></div>
             <p className="contribute-desc">Share a few words of comfort, encouragement or support. Your message will become part of the collective message from the DAS Department Team.</p>
           </div>
-          <div className="deadline"><Heart size={17}/><span>Please share your message by <strong>Friday, 4 January 2027.</strong></span></div>
+          <div className="deadline"><Heart size={17}/><span>Please share your message by <strong>Monday, 4 January 2027.</strong></span></div>
           <form className="message-form" onSubmit={submit}>
             <label>Your Full Name<input value={name} onChange={e => setName(e.target.value)} maxLength={90} placeholder="Enter your name" autoComplete="name" required/></label>
             <label>Your Message<textarea value={message} onChange={e => setMessage(e.target.value)} maxLength={500} rows={5} placeholder="Write your personal message to Isaiah and his family..." required/></label>
