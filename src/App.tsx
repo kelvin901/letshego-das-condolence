@@ -15,8 +15,9 @@ const initialNotes: Note[] = [
 
 const coverMessage = `Dear Isaiah,
 
-On behalf of the entire DAS Department Team, please find our collective condolence card, featuring heartfelt messages of sympathy, 
-encouragement and support from your colleagues.
+Please accept our heartfelt condolences during this difficult time.
+
+On behalf of the entire DAS Department Team, please find our collective condolence card, featuring heartfelt messages of sympathy, encouragement and support from your colleagues.
 
 Warm regards,
 
@@ -200,7 +201,7 @@ function App() {
             <p className="overline">Held in thought and care</p><h2>We are here<br/>with you.</h2>
             <p className="with-you-lead">Isaiah, our hearts are with you.</p>
             <p>Please accept our deepest condolences on the passing of your father. We are all thinking of you and your family during this difficult time.</p>
-            <p>On behalf of the entire DAS Department Team, please find attached our collective condolence card, containing heartfelt messages from your colleagues, together with a small token of support that we have put together for you and your family.</p>
+            <p>On behalf of the entire DAS Department Team, please find attached our collective condolence card, containing heartfelt messages from your colleagues</p>
             <p>There is no need to reply right now. Please take all the time you need with your loved ones, and know that we are here whenever you are ready.</p>
             <p className="signoff">Warm regards,</p><strong>Peter N. Kiriro</strong><span className="role">DAS Department Team</span>
             <div className="cover-actions"><button className="outline-btn" onClick={copyCover}>{copied ? <Check size={16}/> : <Copy size={16}/>} {copied ? "Copied" : "Copy cover message"}</button><button className="outline-btn" onClick={() => window.print()}><Printer size={16}/> Print card</button></div>
