@@ -15,11 +15,8 @@ const initialNotes: Note[] = [
 
 const coverMessage = `Dear Isaiah,
 
-Please accept our deepest condolences on the passing of your father. We are all thinking of you and your family during this difficult time.
-
-On behalf of the entire DAS Department Team, please find attached our collective condolence card, containing heartfelt messages from your colleagues, together with a small token of support that we have put together for you and your family.
-
-There is no need to reply right now. Please take all the time you need with your loved ones, and know that we are here whenever you are ready.
+On behalf of the entire DAS Department Team, please find our collective condolence card, featuring heartfelt messages of sympathy, 
+encouragement and support from your colleagues.
 
 Warm regards,
 
