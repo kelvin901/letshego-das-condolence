@@ -131,3 +131,24 @@
     margin-top: 10px !important;
   }
 }
+.letshego-logo {
+  width: 145px;
+  height: auto;
+  object-fit: contain;
+  display: block;
+}
+
+.letshego-hero-logo {
+  width: 180px;
+  height: auto;
+  object-fit: contain;
+  display: block;
+  margin: 0 auto;
+}
+
+.hero-monogram {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 20px auto;
+}

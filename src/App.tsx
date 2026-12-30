@@ -90,8 +90,11 @@ function App() {
       <a className="skip" href="#our-message">Skip to the message</a>
       <header className="nav">
         <a className="brand" href="#top" aria-label="Letshego Kenya Limited DAS Department home">
-          <span className="brand-mark">L</span>
-          <span><strong>Letshego</strong><small>Kenya Limited · DAS Department</small></span>
+<img
+  src="/letshego-logo.png"
+  alt="Letshego"
+  className="letshego-logo"
+/>          <span><strong>Letshego</strong><small>Kenya Limited · DAS Department</small></span>
         </a>
         <button className="mobile-menu" onClick={() => setMenuOpen(!menuOpen)} aria-label="Toggle navigation">{menuOpen ? <X/> : <Menu/>}</button>
         <nav className={menuOpen ? "nav-links open" : "nav-links"}>
@@ -110,8 +113,13 @@ function App() {
           <div className="hero-shade"/>
           <div className="hero-content">
             <div className="eyebrow"><span/> A message of comfort <span/></div>
-            <div className="hero-monogram">L<span>•</span></div>
-            <p className="hero-kicker">Sending love and comfort</p>
+<div className="hero-monogram">
+  <img
+    src="/letshego-logo.png"
+    alt="Letshego"
+    className="letshego-hero-logo"
+  />
+</div>            <p className="hero-kicker">Sending love and comfort</p>
             <h1>Thinking of You</h1>
             <p className="hero-name">Isaiah Onyango</p>
             <div className="gold-rule"/>
@@ -150,7 +158,7 @@ function App() {
           <div className="contribute-heading"><div><p className="overline">A few words can mean so much</p><h2>Leave Isaiah<br/>a Message</h2></div>
             <p className="contribute-desc">Share a few words of comfort, encouragement or support. Your message will become part of the collective message from the DAS Department Team.</p>
           </div>
-          <div className="deadline"><Heart size={17}/><span>Please share your message by <strong>Friday, 8 January 2027.</strong></span></div>
+          <div className="deadline"><Heart size={17}/><span>Please share your message by <strong>Friday, 4 January 2027.</strong></span></div>
           <form className="message-form" onSubmit={submit}>
             <label>Your Full Name<input value={name} onChange={e => setName(e.target.value)} maxLength={90} placeholder="Enter your name" autoComplete="name" required/></label>
             <label>Your Message<textarea value={message} onChange={e => setMessage(e.target.value)} maxLength={500} rows={5} placeholder="Write your personal message to Isaiah and his family..." required/></label>
@@ -205,7 +213,11 @@ function App() {
 
       <footer className="footer">
         <div className="footer-candles"><div className="candle"><i/></div><div className="candle"><i/></div><div className="candle"><i/></div></div>
-        <div className="footer-content"><div className="footer-brand"><span className="brand-mark">L</span><span><strong>Letshego</strong><small>Kenya Limited · DAS Department</small></span></div>
+        <div className="footer-content"><div className="footer-brand"><img
+  src="/letshego-logo.png"
+  alt="Letshego"
+  className="letshego-logo"
+/><span><strong>Letshego</strong><small>Kenya Limited · DAS Department</small></span></div>
           <p>During difficult moments, the strength of a team<br/>is found in the support we give one another.</p>
           <em>With love, sympathy and solidarity,</em><strong>DAS Department Team</strong>
           <small className="copyright">LETSHEGO KENYA LIMITED · WITH CARE AND SOLIDARITY</small>
