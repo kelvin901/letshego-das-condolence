@@ -11,3 +11,123 @@
 .footer{background:#0b2035;color:white;text-align:center;position:relative;overflow:hidden;min-height:390px;display:grid;place-items:center;padding:75px 20px}.footer:before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 50% 100%,#b98b4a22,transparent 60%)}.footer-content{position:relative}.footer-brand{justify-content:center;color:white}.footer-brand small{color:#aeb9c1}.footer-content>p{font:20px/1.65 "Playfair Display";color:#e2e5e7;margin:35px 0 20px}.footer-content em{display:block;font:italic 14px "Playfair Display";color:#d2bd98;margin-bottom:13px}.footer-content>strong{display:block;text-transform:uppercase;letter-spacing:.16em;font-size:10px}.copyright{display:block;margin-top:50px;color:#82909a;font-size:8px;letter-spacing:.18em}.footer-candles .candle{position:relative;display:inline-block;margin:0 30px;opacity:.13;filter:blur(1px);height:70px;width:30px}
 @media(max-width:760px){.nav{height:70px;padding:0 20px}.mobile-menu{display:block}.nav-links{display:none;position:absolute;top:70px;left:0;right:0;background:white;padding:18px 22px 24px;box-shadow:0 12px 20px #102b4612;flex-direction:column;align-items:stretch;gap:19px}.nav-links.open{display:flex}.nav-cta{justify-content:center}.hero{height:610px;min-height:560px}.hero h1{font-size:49px}.hero-name{font-size:20px}.candle-one{left:4%;bottom:14%}.candle-two{right:3%;bottom:13%}.section-wrap{padding:75px 23px}.section-label{margin-bottom:34px}.intro-grid,.contribute-heading,.with-you{grid-template-columns:1fr;gap:25px}.intro h2{font-size:39px}.intro-copy{font-size:16px}.contribute h2,.with-you h2{font-size:45px}.contribute-desc{margin:0}.message-grid{grid-template-columns:1fr}.register{padding:75px 22px}.register-head{align-items:center}.register h2{font-size:39px}.note-count strong{font-size:38px}.with-you{gap:12px}.with-you-content{padding-top:5px}.footer-content>p{font-size:17px}.privacy{align-items:flex-start;line-height:1.5}.form-meta{gap:12px}.form-meta span:last-child{text-align:right}}
 @media print{.nav,.skip,.scroll-cue,.message-form,.cover-actions,.deadline,.footer-candles{display:none!important}.hero{height:390px;min-height:0;print-color-adjust:exact;-webkit-print-color-adjust:exact}.section-wrap{padding:45px 30px}.opening-note,.register,.footer{print-color-adjust:exact;-webkit-print-color-adjust:exact}.message-grid{grid-template-columns:1fr 1fr}.message-card{break-inside:avoid}.with-you{padding-top:45px}.footer{min-height:250px}}
+
+@media print {
+  body * {
+    visibility: hidden;
+  }
+
+  #message-register,
+  #message-register * {
+    visibility: visible;
+  }
+
+  #message-register {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    padding: 25px;
+    background: white !important;
+    color: black !important;
+  }
+
+  #message-register .section-label,
+  #message-register h2 {
+    color: black !important;
+  }
+
+  #message-register .message-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  #message-register .message-card {
+    background: white !important;
+    border: 1px solid #ddd;
+    break-inside: avoid;
+  }
+
+  #message-register .message-card p,
+  #message-register .message-card strong {
+    color: black !important;
+  }
+
+  #message-register .print-register-btn {
+    display: none !important;
+  }
+}
+
+/* ===================================
+   CONDOLENCE REGISTER - PRINT ONLY
+=================================== */
+
+@media print {
+  @page {
+    size: A4 portrait;
+    margin: 15mm;
+  }
+
+  /* Hide the entire website */
+  body * {
+    visibility: hidden !important;
+  }
+
+  /* Show only the condolence register */
+  #message-register,
+  #message-register * {
+    visibility: visible !important;
+  }
+
+  #message-register {
+    position: absolute !important;
+    top: 0 !important;
+    left: 0 !important;
+    width: 100% !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    background: white !important;
+    color: black !important;
+  }
+
+  /* Remove unnecessary headings and decorative elements */
+  #message-register .section-label,
+  #message-register .print-register-btn,
+  #message-register .card-quote {
+    display: none !important;
+  }
+
+  #message-register h2 {
+    color: black !important;
+    margin-bottom: 15px !important;
+  }
+
+  /* Clean print layout */
+  #message-register .message-grid {
+    display: grid !important;
+    grid-template-columns: 1fr !important;
+    gap: 12px !important;
+  }
+
+  #message-register .message-card {
+    background: white !important;
+    border: 1px solid #ccc !important;
+    border-radius: 5px !important;
+    padding: 15px !important;
+    box-shadow: none !important;
+    break-inside: avoid !important;
+    page-break-inside: avoid !important;
+  }
+
+  #message-register .message-card p {
+    color: black !important;
+    font-size: 11pt !important;
+    line-height: 1.6 !important;
+  }
+
+  #message-register .message-card strong {
+    color: black !important;
+    font-size: 11pt !important;
+    display: block !important;
+    margin-top: 10px !important;
+  }
+}

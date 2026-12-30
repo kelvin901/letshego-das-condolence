@@ -172,6 +172,23 @@ function App() {
           </div>
         </section>
 
+
+<button
+  className="outline-btn print-register-btn"
+  onClick={() => window.print()}
+>
+  <Printer size={16} />
+  Print Condolence Register
+</button>
+
+<button
+  className="outline-btn print-register-btn"
+  onClick={() => window.print()}
+>
+  <Printer size={16} /> Print Team Register
+</button>
+
+
         <section className="with-you section-wrap" id="with-you">
           <div className="section-label"><span>05</span> WITH YOU</div>
           <div className="with-you-content">
